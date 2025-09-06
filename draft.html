@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Draft Status Checker</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="draft.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navtest">
+        <ul>
+            <li><a href="main.html">Homepage</a></li>
+            <li><a href="draft.html">My Status</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="latestnews.html">Latest Updates</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER IMAGE -->
+    <header class="header-section">
+        <img src="draftpagetitleimage.png" alt="Draft Page" class="header-img">
+        <p class="intro-text">Check your draft number and status instantly. Enter your personal information below for accurate results.</p>
+    </header>
+
+    <!-- INPUT FORM -->
+    <section class="form-section">
+        <h2>Enter Your Information</h2>
+        <form id="draftForm">
+            <div class="form-row">
+                <label for="firstNameBox">First Name:</label>
+                <input type="text" id="firstNameBox" placeholder="Ex: Robert">
+            </div>
+            <div class="form-row">
+                <label for="lastNameBox">Last Name:</label>
+                <input type="text" id="lastNameBox" placeholder="Ex: Smith">
+            </div>
+            <div class="form-row">
+                <label for="birthmonth">Birth Month:</label>
+                <select id="birthmonth">
+                    <option value="Jan">January</option>
+                    <option value="Feb">February</option>
+                    <option value="Mar">March</option>
+                    <option value="Apr">April</option>
+                    <option value="May">May</option>
+                    <option value="Jun">June</option>
+                    <option value="Jul">July</option>
+                    <option value="Aug">August</option>
+                    <option value="Sep">September</option>
+                    <option value="Oct">October</option>
+                    <option value="Nov">November</option>
+                    <option value="Dec">December</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label for="birthday">Birth Day:</label>
+                <select id="birthday">
+                    <option value="1">1</option> <option value="2">2</option> <option value="3">3</option> <option value="4">4</option> <option value="5">5</option> <option value="6">6</option> <option value="7">7</option> <option value="8">8</option> <option value="9">9</option> <option value="10">10</option> <option value="11">11</option> <option value="12">12</option> <option value="13">13</option> <option value="14">14</option> <option value="15">15</option> <option value="16">16</option> <option value="17">17</option> <option value="18">18</option> <option value="19">19</option> <option value="20">20</option> <option value="21">21</option> <option value="22">22</option> <option value="23">23</option> <option value="24">24</option> <option value="25">25</option> <option value="26">26</option> <option value="27">27</option> <option value="28">28</option> <option value="29">29</option> <option value="30">30</option> <option value="31">31</option>
+                </select>
+            </div>
+            <button type="button" id="enterInformation" onclick="enter()">Check Status</button>
+        </form>
+    </section>
+
+    <hr class="divider">
+
+    <!-- STATUS DISPLAY -->
+    <section class="status-section">
+        <h2>Your Draft Status</h2>
+        <div class="status-container">
+            <div class="status-text">
+                <p id="statusUpdate1">Drafting Status: N/A</p>
+                <p id="statusUpdate2">ID Number: N/A</p>
+                <p id="statusUpdate3">Military Base: N/A</p>
+                <p id="statusUpdate4">Report By: N/A</p>
+                <p id="statusUpdate5">Reporting Officer: N/A</p>
+            </div>
+            <div id="statusstuff" class="status-images">
+                <div class="officer">
+                    <p>Lt Col Joe M Jackson</p>
+                    <img src="https://media.defense.gov/2016/Apr/01/2001508865/2000/2000/0/160401-D-LN615-005.JPG" alt="Officer">
+                </div>
+                <div class="base">
+                    <p>Chanute AFB, IL</p>
+                    <img src="militarybase.png" alt="Military Base">
+                </div>
+            </div>
+        </div>
+        <p id="def"></p>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ADDITIONAL INFO -->
+    <section class="info-section">
+        <p>Questions about deferments? Contact your local draft board.</p>
+        <p>For information on alternative service, inquire with your Selective Service representative.</p>
+        <p>For appeals, legal assistance is available through local veterans' organizations.</p>
+    </section>
+
+    <script src="draft.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Draft Status</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navtest">
+        <ul>
+            <li><a href="main.html">Homepage</a></li>
+            <li><a href="draft.html">My Status</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="latestnews.html">Latest Updates</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER IMAGE -->
+    <header class="header-section">
+        <img src="homepagetitleimage.png" alt="Homepage Title" class="header-img">
+        <p class="date-text">15 December, 1969</p>
+        <p class="intro-text">Unsure about your draft number? We provide clear updates, resources, and support so you can understand your status and options.</p>
+        <p class="sub-intro-text">During the Vietnam War, thousands of young Americans faced uncertainty about the draft. This site helps you understand where you stand, what your options are, and how others are coping. Meet new people and talk to your officers.</p>
+    </header>
+
+    <hr class="divider">
+
+    <!-- REVIEWS SECTION -->
+    <!-- REVIEWS SECTION -->
+<section class="reviews-section">
+  <h2>Reviews</h2>
+
+  <div class="review">
+      <img src="harold.png" alt="Harold J. Whitman" class="review-img">
+      <div class="review-content">
+          <p class="review-text">"This site made it clear where I stand. I didn't understand the lottery at all until I typed in my number here. Now I know exactly what's expected of me. Saves a lot of worry." — <span class="bold-word">Harold J. Whitman, 22, Cincinnati, Ohio</span></p>
+          <p class="review-stars">⭐⭐⭐⭐⭐</p>
+      </div>
+  </div>
+
+  <div class="review">
+      <img src="robert.png" alt="Robert L. Carver" class="review-img">
+      <div class="review-content">
+          <p class="review-text">"The newspapers are confusing, and our draft board hardly answers the phone. This page gave me a straight answer in seconds. I even got the name of the officer I'm supposed to contact. Very helpful." — <span class="bold-word">Robert L. Carver, 19, Des Moines, Iowa</span></p>
+          <p class="review-stars">⭐⭐⭐⭐⭐</p>
+      </div>
+  </div>
+
+  <div class="review">
+      <img src="edwin.png" alt="Edwin P. Callahan" class="review-img">
+      <div class="review-content">
+          <p class="review-text">"I was sure my number meant trouble, but it turns out I'm safe this year. The explanation and instructions were clear. Wish we had something like this sooner." — <span class="bold-word">Edwin P. Callahan, 21, Boston, Massachusetts</span></p>
+          <p class="review-stars">⭐⭐⭐⭐⭐</p>
+      </div>
+  </div>
+</section>
+
+
+    <!-- Firebase Script -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-analytics.js";
+
+        const firebaseConfig = {
+          apiKey: "AIzaSyD9wLmB64OhfjWHLuwyokmCsk45I777_Zk",
+          authDomain: "hackathon-project-4794f.firebaseapp.com",
+          projectId: "hackathon-project-4794f",
+          storageBucket: "hackathon-project-4794f.firebasestorage.app",
+          messagingSenderId: "822994925942",
+          appId: "1:822994925942:web:4333c2509da8af8c6ca257",
+          measurementId: "G-CP7R5S5VBW"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+    </script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DraftChoice Latest Updates</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* BODY */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #faf2d4;
+            font-family: "Old Standard TT", serif;
+            color: #2a2a2a;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        .navtest {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #3e0000;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .navtest ul {
+            list-style: none;
+            margin: 0;
+            padding: 0 2%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fcfcef;
+        }
+
+        .navtest li {
+            margin: 0 1.5vw;
+            font-size: 1.5vw;
+            border-radius: 5px;
+            transition: transform 0.2s ease;
+        }
+
+        .navtest li:hover { transform: scale(1.05); }
+
+        .navtest a {
+            color: #2a2a2a;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: block;
+            text-align: center;
+            font-weight: 400;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .navtest a:hover {
+            background-color: #e2e0cc;
+            border-radius: 5px;
+            color: #490000;
+        }
+
+        /* HEADER */
+        .header-section {
+            padding-top: 100px;
+            text-align: center;
+        }
+
+        .header-img {
+            width: 90%;
+            max-width: 1200px;
+            border-radius: 8px;
+        }
+
+        .intro-text {
+            font-size: 1.4vw;
+            margin: 20px auto 40px auto;
+            max-width: 900px;
+        }
+
+        /* UPDATE SECTIONS */
+        section {
+            max-width: 900px;
+            margin: 0 auto 40px auto;
+            padding: 0 20px;
+        }
+
+        section h2 {
+            font-size: 2vw;
+            color: #490000;
+            margin-bottom: 15px;
+        }
+
+        section h3 {
+            font-size: 1.7vw;
+            color: #3e0000;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            font-size: 1.35vw;
+            margin-bottom: 10px;
+        }
+
+        section img {
+            width: 100%;
+            border-radius: 5px;
+            margin-top: 1em;
+        }
+
+        .update-card {
+            background-color: #fcfcef;
+            padding: 1.5em;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 2em;
+            transition: transform 0.2s ease;
+        }
+
+        .update-card:hover {
+            transform: translateY(-2px);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navtest li { font-size: 3vw; margin: 0 3vw; }
+            .intro-text, section p { font-size: 3vw; }
+            section h2 { font-size: 4vw; }
+            section h3 { font-size: 3.5vw; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navtest">
+        <ul>
+            <li><a href="main.html">Homepage</a></li>
+            <li><a href="draft.html">My Status</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="latestnews.html">Latest Updates</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="header-section">
+        <img src="homepagetitleimage.png" alt="DraftChoice Latest Updates" class="header-img">
+        <p class="intro-text">Stay informed on the latest draft lotteries, Vietnam War updates, and military installations near Illinois.</p>
+    </header>
+
+    <!-- CONTENT -->
+    <main>
+        <!-- DRAFT LOTTERY -->
+        <section>
+            <h2>Recent Draft Lottery</h2>
+            <div class="update-card">
+                <p>On <strong>December 1, 1969</strong>, the United States held its first Vietnam-era <strong>draft lottery</strong> since 1942. This lottery determined the order of induction for men born between <strong>January 1, 1944</strong> and <strong>December 31, 1950</strong>.</p>
+                <p>The event was conducted at the Selective Service National Headquarters in Washington, D.C., and televised nationally.</p>
+                <img src="https://mavm.org/wp-content/uploads/2020/12/draft.png" alt="1969 Draft Lottery">
+            </div>
+        </section>
+
+        <!-- WAR UPDATES -->
+        <section>
+            <h2>Vietnam War Updates</h2>
+            <div class="update-card">
+                <p>The United States has been deeply involved in the Vietnam War. President <strong>Richard Nixon</strong> announced plans to decrease U.S. troop levels by 25,000, beginning the policy known as <strong>Vietnamization</strong>.</p>
+                <p>This strategy aimed to gradually transfer combat responsibilities to South Vietnamese forces while reducing American military presence.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Helicopters_of_the_170th_and_the_189th_Helicopter_Assault_Companies%2C_await_the_leading_of_troops_at_Polei_Kleng%2C_in..._-_NARA_-_531458.tif/lossy-page1-1200px-Helicopters_of_the_170th_and_the_189th_Helicopter_Assault_Companies%2C_await_the_leading_of_troops_at_Polei_Kleng%2C_in..._-_NARA_-_531458.tif.jpg" alt="Vietnam War 1969">
+            </div>
+        </section>
+
+        <!-- MILITARY BASES -->
+        <section>
+            <h2>Nearby Military Bases (Illinois)</h2>
+
+            <div class="update-card">
+                <h3>Arlington Heights Air Force Station</h3>
+                <p><strong>Location:</strong> Arlington Heights, IL<br>
+                <strong>Role:</strong> General surveillance radar station<br>
+                <strong>Active Years:</strong> 1960-1969</p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReKMVuXf6-0xPt9Hbx9oG6rOM12KD7RQd-mw&s" alt="Arlington Heights Air Force Station">
+            </div>
+
+            <div class="update-card">
+                <h3>Naval Air Station Glenview</h3>
+                <p><strong>Location:</strong> Glenview, IL<br>
+                <strong>Role:</strong> Naval Air Station, training center for enlisted Navy personnel</p>
+                <img src="https://i.pinimg.com/originals/46/35/bc/4635bcb413cbf1f835e0a6e058789561.jpg" alt="Naval Air Station Glenview">
+            </div>
+
+            <div class="update-card">
+                <h3>Scott Air Force Base</h3>
+                <p><strong>Location:</strong> Belleville, IL<br>
+                <strong>Role:</strong> Headquarters for Nike missile defense and Air Force operations</p>
+                <img src="https://media.defense.gov/2017/Feb/08/2001696535/2000/2000/0/170203-F-XX000-001.JPG" alt="Scott Air Force Base">
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

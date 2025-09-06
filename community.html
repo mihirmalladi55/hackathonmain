@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>DraftChoice Community</title>
+    <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0; padding:0; background-color:#faf2d4;">
+
+    <!-- NAVBAR -->
+    <nav class="navtest">
+        <ul>
+            <li class="old-standard-tt-regular"><a href="main.html">Homepage</a></li>
+            <li class="old-standard-tt-regular"><a href="draft.html">My Status</a></li>
+            <li class="old-standard-tt-regular"><a href="help.html">Help</a></li>
+            <li class="old-standard-tt-regular"><a href="desserts.html">Community</a></li>
+            <li class="old-standard-tt-regular"><a href="latestnews.html">Latest Updates</a></li>
+        </ul>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="scroll-box" style="padding-top:6%">
+        <img src="homepagetitleimage.png" width="100%" style="display:block;">
+    </div>
+
+    <div style="padding:2% 5%; max-width:1000px; margin:auto;">
+
+        <h1 class="old-standard-tt-regular" style="text-align:center; font-size:2.5vw; color:#490000; margin-top:1em;">
+            Community Forum
+        </h1>
+        <p class="old-standard-tt-regular" style="text-align:center; font-size:1.35vw; margin-top:0.5em;">
+            Connect with other users, share tips, ask questions, and discuss your draft experiences.
+        </p>
+
+        <hr style="border-top:2px solid #dcd8c2; margin:2em auto; width:75%;">
+
+        <!-- COMMUNITY POSTS -->
+        <section>
+            <h2 class="old-standard-tt-regular" style="font-size:2vw; color:#490000; margin-bottom:1em;">Recent Posts</h2>
+
+            <!-- POSTS CONTAINER -->
+            <div id="posts-container">
+                <!-- Example Post -->
+                <div style="background-color:#fcfcef; padding:1.5em; margin-bottom:1.5em; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+                    <p class="old-standard-tt-regular" style="font-weight:bold; margin-bottom:0.3em;">Harold J. Whitman <span style="font-weight:normal; font-size:0.9em; color:#555;">— 15 June, 1969</span></p>
+                    <p class="old-standard-tt-regular" style="margin-bottom:0.5em;">
+                        Just got my draft number! Not sure what it means, but this site explained everything. Thanks, DraftChoice!
+                    </p>
+                    <div style="padding-left:1em; border-left:2px solid #dcd8c2; margin-top:0.5em;">
+                        <p class="old-standard-tt-regular" style="font-weight:bold; margin-bottom:0.2em;">Robert L. Carver <span style="font-weight:normal; font-size:0.85em; color:#555;">— 15 June, 1969</span></p>
+                        <p class="old-standard-tt-regular">Glad it helped! I was confused too until I used DraftChoice.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border-top:1px solid #dcd8c2; margin:2em 0;">
+
+        <!-- TIPS & ADVICE -->
+        <section>
+            <h2 class="old-standard-tt-regular" style="font-size:2vw; color:#490000; margin-bottom:1em;">Tips & Advice</h2>
+            <ul class="old-standard-tt-regular" style="font-size:1.35vw; line-height:1.6;">
+                <li>Always double-check your draft number after it’s released.</li>
+                <li>Share any updates or insights with the community.</li>
+                <li>Read older posts to see how others handled their draft process.</li>
+            </ul>
+        </section>
+
+        <hr style="border-top:1px solid #dcd8c2; margin:2em 0;">
+
+        <!-- SUBMIT A POST -->
+        <section>
+            <h2 class="old-standard-tt-regular" style="font-size:2vw; color:#490000; margin-bottom:1em;">Submit a Post</h2>
+            <form id="post-form" style="display:flex; flex-direction:column;">
+                <input type="text" id="username" placeholder="Your Name" style="padding:0.8em; margin-bottom:1em; border-radius:5px; border:1px solid #dcd8c2; font-family:'Old Standard TT', serif;" required>
+                <textarea id="message" placeholder="Your Message" style="padding:0.8em; margin-bottom:1em; border-radius:5px; border:1px solid #dcd8c2; font-family:'Old Standard TT', serif;" rows="5" required></textarea>
+                <button type="submit" style="padding:0.8em; border:none; background-color:#490000; color:white; font-family:'Old Standard TT', serif; font-size:1.2vw; border-radius:5px; cursor:pointer; transition:0.3s;">Post</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const form = document.getElementById('post-form');
+        const postsContainer = document.getElementById('posts-container');
+
+        form.addEventListener('submit', function(e){
+            e.preventDefault(); // prevent page reload
+
+            const username = document.getElementById('username').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if(!username || !message) return; // do nothing if empty
+
+            // Create new post div
+            const postDiv = document.createElement('div');
+            postDiv.style.backgroundColor = '#fcfcef';
+            postDiv.style.padding = '1.5em';
+            postDiv.style.marginBottom = '1.5em';
+            postDiv.style.borderRadius = '8px';
+            postDiv.style.boxShadow = '0 2px 5px rgba(0,0,0,0.1)';
+
+            // Current date
+            const now = new Date();
+            const dateStr = now.toLocaleDateString();
+
+            postDiv.innerHTML = `
+                <p class="old-standard-tt-regular" style="font-weight:bold; margin-bottom:0.3em;">
+                    ${username} <span style="font-weight:normal; font-size:0.9em; color:#555;">— ${dateStr}</span>
+                </p>
+                <p class="old-standard-tt-regular" style="margin-bottom:0.5em;">${message}</p>
+            `;
+
+            // Add new post to top
+            postsContainer.prepend(postDiv);
+
+            // Clear form
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
